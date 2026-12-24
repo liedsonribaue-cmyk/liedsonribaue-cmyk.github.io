@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.liedsonribaue_cmyk.twa",
+        "sha256_cert_fingerprints": ["9E:14:75:21:B1:73:CA:33:E6:EC:CE:BE:A4:72:CD:52:C6:B0:37:DC:06:CE:FF:8B:E2:64:FA:6F:10:82:D1:86"]
+      }
+    }]
